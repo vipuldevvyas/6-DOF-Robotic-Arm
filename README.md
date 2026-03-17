@@ -11,7 +11,7 @@ A robotic arm with 6 degrees of freedom made out of 3D printed parts. The softwa
 
 ## Flow Chart:
 
-<img src="./img/Robotic_arm.drawio.svg" alt="Flowchart" width="100%"/>
+<img src="./6-DOF-Robotic-Arm/img/Robotic_arm.drawio.svg" alt="Flowchart" width="100%"/>
 
 ## Pic of the model:
 
