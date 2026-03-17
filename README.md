@@ -15,7 +15,7 @@ A robotic arm with 6 degrees of freedom made out of 3D printed parts. The softwa
 
 ## Pic of the model:
 
-![Hardware model](img/6dof_robotic_arm_1.jpeg)
+![Hardware model](6-DOF-Robotic-Arm-main/img/6dof_robotic_arm_1.jpeg)
 
 ## Softwares Used:
 
